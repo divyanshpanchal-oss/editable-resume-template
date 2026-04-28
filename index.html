@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate AI Resume Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+    <div class="resume-wrapper" id="resume">
+        <div class="sidebar">
+            <div class="profile-uploader">
+                <label for="imageInput" class="img-label">
+                    <img id="displayImg" src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="Profile">
+                    <span class="upload-hint">Change Photo</span>
+                </label>
+                <input type="file" id="imageInput" accept="image/*" style="display:none">
+                <h1 contenteditable="true" spellcheck="false">FULL NAME</h1>
+                <p contenteditable="true" spellcheck="false" class="tag">Profession Title</p>
+            </div>
+
+            <div class="side-section">
+                <h3 class="side-title">CONTACT</h3>
+                <p contenteditable="true">📞 +91 00000 00000</p>
+                <p contenteditable="true">📧 email@example.com</p>
+                <p contenteditable="true">📍 City, State, ZIP</p>
+            </div>
+
+            <div class="side-section">
+                <h3 class="side-title">SKILLS</h3>
+                <p contenteditable="true">• Skill One</p>
+                <p contenteditable="true">• Skill Two</p>
+                <p contenteditable="true">• Skill Three</p>
+            </div>
+        </div>
+
+        <div class="main-panel">
+            <div class="section">
+                <h2 class="cyan-text">CAREER OBJECTIVE</h2>
+                <div class="glass-box">
+                    <p contenteditable="true" id="typing-box">Click here to write your career goal. This text is fully editable and will look professional in the final PDF.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="cyan-text">EDUCATION</h2>
+                <table class="edu-table">
+                    <thead>
+                        <tr>
+                            <th contenteditable="true">Degree</th>
+                            <th contenteditable="true">Institution</th>
+                            <th contenteditable="true">Score</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td contenteditable="true">Your Degree</td>
+                            <td contenteditable="true">University Name</td>
+                            <td contenteditable="true">90%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="section">
+                <h2 class="cyan-text">EXPERIENCE & PROJECTS</h2>
+                <div class="project-card">
+                    <h4 contenteditable="true">Project / Job Role</h4>
+                    <p contenteditable="true">Describe your achievements and responsibilities here. Be specific about your contributions.</p>
+                </div>
+            </div>
+
+            <div class="declaration-box">
+                <p><em>"I hereby declare that all the information provided above is true."</em></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="controls">
+        <p class="edit-mode-tag">✨ LIVE EDIT MODE ACTIVE</p>
+        <button class="download-btn" onclick="generatePDF()">📥 Download Professional PDF</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
